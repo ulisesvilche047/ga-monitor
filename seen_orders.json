@@ -165,45 +165,45 @@
     "call_id": "GA-2026-040",
     "titulo": "Ruta abierta",
     "completo": false,
-    "horas_subidas": 2343.36,
+    "horas_subidas": 2365.31,
     "horas_totales": 2500.0,
     "precio_hora_usd": 3.8,
-    "last_seen": "2026-12-19T18:41:23.685704+00:00"
+    "last_seen": "2026-12-19T21:44:36.251022+00:00"
   },
   "GA-2026-041": {
     "call_id": "GA-2026-041",
     "titulo": "Fuego cruzado",
     "completo": false,
-    "horas_subidas": 1153.15,
+    "horas_subidas": 1159.59,
     "horas_totales": 4500.0,
     "precio_hora_usd": 3.6,
-    "last_seen": "2026-12-19T18:41:23.685704+00:00"
+    "last_seen": "2026-12-19T21:44:36.251022+00:00"
   },
   "GA-2026-042": {
     "call_id": "GA-2026-042",
     "titulo": "Filo y escudo",
     "completo": false,
-    "horas_subidas": 310.4,
+    "horas_subidas": 312.26,
     "horas_totales": 3000.0,
     "precio_hora_usd": 3.55,
-    "last_seen": "2026-12-19T18:41:23.685704+00:00"
+    "last_seen": "2026-12-19T21:44:36.251022+00:00"
   },
   "GA-2026-043": {
     "call_id": "GA-2026-043",
     "titulo": "Acción sin pausa",
     "completo": false,
-    "horas_subidas": 901.07,
+    "horas_subidas": 906.31,
     "horas_totales": 2500.0,
     "precio_hora_usd": 3.2,
-    "last_seen": "2026-12-19T18:41:23.685704+00:00"
+    "last_seen": "2026-12-19T21:44:36.251022+00:00"
   },
   "GA-2026-045": {
     "call_id": "GA-2026-045",
     "titulo": "Explorá sin límites",
     "completo": false,
-    "horas_subidas": 225.58,
+    "horas_subidas": 227.39,
     "horas_totales": 1500.0,
     "precio_hora_usd": 3.2,
-    "last_seen": "2026-12-19T18:41:23.685704+00:00"
+    "last_seen": "2026-12-19T21:44:36.251022+00:00"
   }
 }
