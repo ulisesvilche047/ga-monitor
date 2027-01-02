@@ -168,16 +168,16 @@
     "horas_subidas": 2512.01,
     "horas_totales": 2500.0,
     "precio_hora_usd": 3.8,
-    "last_seen": "2027-01-02T07:43:33.515619+00:00"
+    "last_seen": "2027-01-02T14:51:30.804677+00:00"
   },
   "GA-2026-041": {
     "call_id": "GA-2026-041",
     "titulo": "Fuego cruzado",
     "completo": false,
-    "horas_subidas": 2697.61,
+    "horas_subidas": 2710.77,
     "horas_totales": 4500.0,
     "precio_hora_usd": 3.6,
-    "last_seen": "2027-01-02T07:43:33.515619+00:00"
+    "last_seen": "2027-01-02T14:51:30.804677+00:00"
   },
   "GA-2026-042": {
     "call_id": "GA-2026-042",
@@ -186,24 +186,24 @@
     "horas_subidas": 483.79,
     "horas_totales": 3000.0,
     "precio_hora_usd": 3.55,
-    "last_seen": "2027-01-02T07:43:33.515619+00:00"
+    "last_seen": "2027-01-02T14:51:30.804677+00:00"
   },
   "GA-2026-043": {
     "call_id": "GA-2026-043",
     "titulo": "Acción sin pausa",
     "completo": false,
-    "horas_subidas": 1551.44,
+    "horas_subidas": 1555.11,
     "horas_totales": 2500.0,
     "precio_hora_usd": 3.2,
-    "last_seen": "2027-01-02T07:43:33.515619+00:00"
+    "last_seen": "2027-01-02T14:51:30.804677+00:00"
   },
   "GA-2026-045": {
     "call_id": "GA-2026-045",
     "titulo": "Explorá sin límites",
     "completo": false,
-    "horas_subidas": 421.59,
+    "horas_subidas": 422.3,
     "horas_totales": 1500.0,
     "precio_hora_usd": 3.2,
-    "last_seen": "2027-01-02T07:43:33.515619+00:00"
+    "last_seen": "2027-01-02T14:51:30.804677+00:00"
   }
 }
